@@ -64,13 +64,13 @@ Computer Science undergraduate passionate about building practical software and 
 # 📈 GitHub Activity
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=Zabed05&theme=dark&hide_border=false&include_all_commits=false&count_private=false" /> &nbsp;&nbsp;&nbsp;
-  <img height="180em" src="https://streak-stats.demolab.com?user=Zabed05&theme=dark&hide_border=false" />
+  <img height="145em" src="https://github-readme-stats.shion.dev/api?username=Zabed05&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
+  &nbsp;
+  <img height="145em" src="https://streak-stats.demolab.com?user=Zabed05&theme=dark&hide_border=false" />
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zabed05&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+  <img height="145em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zabed05&theme=dark&hide_border=false&layout=compact" />
 </p>
-
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

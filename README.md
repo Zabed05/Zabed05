@@ -69,8 +69,14 @@ Computer Science undergraduate passionate about building practical software and 
   <img height="170em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Zabed05&theme=dark&hide_border=false&layout=compact" />
 </p>
 
+<!-- GitHub Contribution Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zabed05&theme=github-compact&hide_border=true&area=true" width="95%" />
+  <a href="https://github.com/AditthyaSS">
+    <img
+      src="https://github-readme-activity-graph-kappa-five.vercel.app/graph?username=Zabed05&bg_color=0D1117&color=A177FE&line=A177FE&point=FFFFFF&area=true&area_color=A177FE&hide_border=true"
+      alt="Zabed's Contribution Graph"
+    />
+  </a>
 </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

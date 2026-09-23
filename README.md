@@ -71,7 +71,7 @@ Computer Science undergraduate passionate about building practical software and 
 
 <!-- GitHub Contribution Graph -->
 <p align="center">
-  <a href="https://github.com/AditthyaSS">
+  <a href="https://github.com/Zabed05">
     <img
       src="https://github-readme-activity-graph-kappa-five.vercel.app/graph?username=Zabed05&bg_color=0D1117&color=A177FE&line=A177FE&point=FFFFFF&area=true&area_color=A177FE&hide_border=true"
       alt="Zabed's Contribution Graph"
